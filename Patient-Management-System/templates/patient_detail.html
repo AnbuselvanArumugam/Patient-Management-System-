@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+{% block content %}
+    <div class="card shadow-sm">
+        <div class="card-header">
+            <h2>Patient Details</h2>
+        </div>
+        <div class="card-body">
+            <h3 class="card-title">{{ patient.name }}</h3>
+            <hr>
+            <p><strong>Patient ID:</strong> {{ patient.patient_id }}</p>
+            <p><strong>Age:</strong> {{ patient.age }}</p>
+            <p><strong>Gender:</strong> {{ patient.gender }}</p>
+            <p><strong>Diagnosis:</strong> {{ patient.diagnosis }}</p>
+        </div>
+        <div class="card-footer">
+            <a href="{{ url_for('index') }}" class="btn btn-secondary">Back</a>
+        </div>
+    </div>
+{% endblock %}
